@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="container">
+  <h2>Input Nilai Mahasiswa</h2>
+
+  <form method="POST">
+    <input name="nim" placeholder="NIM" required>
+    <input name="nama" placeholder="Nama Mahasiswa" required>
+    <input name="matakuliah" placeholder="Mata Kuliah" required>
+    <input name="uts" type="number" placeholder="UTS" required>
+    <input name="uas" type="number" placeholder="UAS" required>
+    <input name="praktek" type="number" placeholder="Praktek" required>
+    <input name="latihan" type="number" placeholder="Latihan" required>
+
+    <button type="submit">Simpan Nilai</button>
+  </form>
+</div>

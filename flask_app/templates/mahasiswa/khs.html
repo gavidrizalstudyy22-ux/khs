@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="container">
+  <h2>Kartu Hasil Studi</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Mata Kuliah</th>
+        <th>UTS</th>
+        <th>UAS</th>
+        <th>Praktek</th>
+        <th>Latihan</th>
+        <th>Nilai Akhir</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {% for k in khs %}
+      <tr>
+        <td>{{ k.matakuliah }}</td>
+        <td>{{ k.uts }}</td>
+        <td>{{ k.uas }}</td>
+        <td>{{ k.praktek }}</td>
+        <td>{{ k.latihan }}</td>
+        <td><b>{{ k.nilai_akhir }}</b></td>
+        <td>
+          <a href="/dosen/edit/{{ k.nim }}/{{ k.matakuliah }}">✏️ Edit</a> |
+          <a href="/dosen/hapus/{{ k.nim }}/{{ k.matakuliah }}"
+             onclick="return confirm('Yakin hapus nilai mata kuliah ini?')">
+             🗑️ Hapus
+          </a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

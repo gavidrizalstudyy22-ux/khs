@@ -1,0 +1,172 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #eef2f7, #dbeafe);
+    min-height: 100vh;
+    padding: 40px;
+    color: #1f2933;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h2 {
+    margin-bottom: 25px;
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 26px;
+    letter-spacing: 0.5px;
+}
+
+/* =========================
+   FORM DOSEN
+========================= */
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+form input {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+form button {
+    grid-column: span 2;
+    padding: 14px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    border: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* =========================
+   TABLE KHS
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table thead {
+    background: #1e40af;
+    color: #ffffff;
+}
+
+table th,
+table td {
+    padding: 14px 12px;
+    text-align: center;
+}
+
+table th {
+    font-size: 14px;
+    letter-spacing: 0.4px;
+}
+
+table tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+table tbody tr:hover {
+    background: #e0e7ff;
+    transition: 0.2s;
+}
+
+table td:last-child {
+    font-weight: bold;
+    color: #1e40af;
+}
+
+/* =========================
+   BADGE NILAI
+========================= */
+.nilai-bagus {
+    color: #16a34a;
+}
+
+.nilai-sedang {
+    color: #ca8a04;
+}
+
+.nilai-kurang {
+    color: #dc2626;
+}
+
+/* =========================
+   LINK & NAV
+========================= */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: span 1;
+    }
+
+    table th,
+    table td {
+        font-size: 12px;
+        padding: 10px;
+    }
+}

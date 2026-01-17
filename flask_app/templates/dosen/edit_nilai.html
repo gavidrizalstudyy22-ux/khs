@@ -1,0 +1,14 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<div class="container">
+  <h2>Edit Nilai</h2>
+
+  <form method="POST">
+    <input type="number" name="uts" value="{{ k.uts }}" required>
+    <input type="number" name="uas" value="{{ k.uas }}" required>
+    <input type="number" name="praktek" value="{{ k.praktek }}" required>
+    <input type="number" name="latihan" value="{{ k.latihan }}" required>
+
+    <button type="submit">Update Nilai</button>
+  </form>
+</div>
